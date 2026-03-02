@@ -19,7 +19,7 @@ This is a reinforcement learning project that uses **Q-learning** to train an in
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/trafficflow.git
+git clone https://github.com/choychen/MachineLearningAss1.git
 cd trafficflow
 
 # 2. Create virtual environment (recommended)
